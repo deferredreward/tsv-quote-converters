@@ -1,0 +1,625 @@
+2025-03-10T21:42:04.142Z: Starting script
+2025-03-10T21:42:04.172Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-10T21:42:04.175Z: Current working directory: /home/node
+2025-03-10T21:42:04.177Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-10T21:42:04.182Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-10T21:42:04.189Z: Input file size: 9149 bytes
+2025-03-10T21:42:04.192Z: Input format: .csv, Output format: .csv
+2025-03-10T21:42:04.195Z: Converting input to TSV format
+2025-03-10T21:42:04.220Z: TSV content size: 9046 bytes
+2025-03-10T21:42:04.223Z: Processing with command: gl2ol, book: 1sa
+2025-03-10T21:42:13.585Z: Processing completed successfully
+2025-03-10T21:42:13.588Z: Converting output to final format
+2025-03-10T21:42:13.603Z: Output content size: 10477 bytes
+2025-03-10T21:42:13.606Z: Writing output to: /data/shared/output.csv
+2025-03-10T21:42:13.612Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-10T21:42:13.636Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-10T21:42:13.649Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-10T21:42:13.655Z: Exiting with success code 0
+2025-03-10T21:52:27.872Z: Starting script
+2025-03-10T21:52:27.894Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-10T21:52:27.896Z: Current working directory: /home/node
+2025-03-10T21:52:27.901Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-10T21:52:27.905Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-10T21:52:27.908Z: Input file size: 9159 bytes
+2025-03-10T21:52:27.910Z: Input format: .csv, Output format: .csv
+2025-03-10T21:52:27.912Z: Converting input to TSV format
+2025-03-10T21:52:27.949Z: TSV content size: 9054 bytes
+2025-03-10T21:52:27.955Z: Processing with command: gl2ol, book: 1sa
+2025-03-10T21:52:37.759Z: Processing completed successfully
+2025-03-10T21:52:37.762Z: Converting output to final format
+2025-03-10T21:52:37.772Z: Output content size: 10520 bytes
+2025-03-10T21:52:37.775Z: Writing output to: /data/shared/output.csv
+2025-03-10T21:52:37.780Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-10T21:52:37.796Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-10T21:52:37.806Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-10T21:52:37.810Z: Exiting with success code 0
+2025-03-10T22:17:43.016Z: Starting script
+2025-03-10T22:17:43.036Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-10T22:17:43.037Z: Current working directory: /home/node
+2025-03-10T22:17:43.038Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-10T22:17:43.040Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-10T22:17:43.043Z: Input file size: 9159 bytes
+2025-03-10T22:17:43.045Z: Input format: .csv, Output format: .csv
+2025-03-10T22:17:43.046Z: Converting input to TSV format
+2025-03-10T22:17:43.071Z: TSV content size: 9054 bytes
+2025-03-10T22:17:43.074Z: Processing with command: gl2ol, book: 1sa
+2025-03-10T22:17:52.660Z: Processing completed successfully
+2025-03-10T22:17:52.663Z: Converting output to final format
+2025-03-10T22:17:52.675Z: Output content size: 10520 bytes
+2025-03-10T22:17:52.677Z: Writing output to: /data/shared/output.csv
+2025-03-10T22:17:52.681Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-10T22:17:52.702Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-10T22:17:52.714Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-10T22:17:52.719Z: Exiting with success code 0
+2025-03-10T22:44:22.370Z: Starting script
+2025-03-10T22:44:22.383Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-10T22:44:22.385Z: Current working directory: /home/node
+2025-03-10T22:44:22.387Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-10T22:44:22.389Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-10T22:44:22.391Z: Input file size: 9159 bytes
+2025-03-10T22:44:22.393Z: Input format: .csv, Output format: .csv
+2025-03-10T22:44:22.394Z: Converting input to TSV format
+2025-03-10T22:44:22.415Z: TSV content size: 9054 bytes
+2025-03-10T22:44:22.420Z: Processing with command: gl2ol, book: 1sa
+2025-03-10T22:44:31.437Z: Processing completed successfully
+2025-03-10T22:44:31.442Z: Converting output to final format
+2025-03-10T22:44:31.452Z: Output content size: 10520 bytes
+2025-03-10T22:44:31.454Z: Writing output to: /data/shared/output.csv
+2025-03-10T22:44:31.459Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-10T22:44:31.487Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-10T22:44:31.497Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-10T22:44:31.501Z: Exiting with success code 0
+2025-03-10T23:02:17.200Z: Starting script
+2025-03-10T23:02:17.221Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-10T23:02:17.222Z: Current working directory: /home/node
+2025-03-10T23:02:17.224Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-10T23:02:17.225Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-10T23:02:17.227Z: Input file size: 9159 bytes
+2025-03-10T23:02:17.228Z: Input format: .csv, Output format: .csv
+2025-03-10T23:02:17.229Z: Converting input to TSV format
+2025-03-10T23:02:17.248Z: TSV content size: 9054 bytes
+2025-03-10T23:02:17.251Z: Processing with command: gl2ol, book: 1sa
+2025-03-10T23:02:26.452Z: Processing completed successfully
+2025-03-10T23:02:26.456Z: Converting output to final format
+2025-03-10T23:02:26.468Z: Output content size: 10520 bytes
+2025-03-10T23:02:26.471Z: Writing output to: /data/shared/output.csv
+2025-03-10T23:02:26.478Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-10T23:02:26.498Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-10T23:02:26.511Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-10T23:02:26.517Z: Exiting with success code 0
+2025-03-10T23:04:17.346Z: Starting script
+2025-03-10T23:04:17.358Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-10T23:04:17.359Z: Current working directory: /home/node
+2025-03-10T23:04:17.361Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-10T23:04:17.364Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-10T23:04:17.371Z: Input file size: 9159 bytes
+2025-03-10T23:04:17.374Z: Input format: .csv, Output format: .csv
+2025-03-10T23:04:17.376Z: Converting input to TSV format
+2025-03-10T23:04:17.406Z: TSV content size: 9054 bytes
+2025-03-10T23:04:17.409Z: Processing with command: gl2ol, book: 1sa
+2025-03-10T23:04:27.055Z: Processing completed successfully
+2025-03-10T23:04:27.061Z: Converting output to final format
+2025-03-10T23:04:27.071Z: Output content size: 10520 bytes
+2025-03-10T23:04:27.074Z: Writing output to: /data/shared/output.csv
+2025-03-10T23:04:27.081Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-10T23:04:27.100Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-10T23:04:27.114Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-10T23:04:27.119Z: Exiting with success code 0
+2025-03-10T23:11:53.419Z: Starting script
+2025-03-10T23:11:53.424Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-10T23:11:53.426Z: Current working directory: /home/node
+2025-03-10T23:11:53.429Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-10T23:11:53.431Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-10T23:11:53.433Z: Input file size: 9159 bytes
+2025-03-10T23:11:53.435Z: Input format: .csv, Output format: .csv
+2025-03-10T23:11:53.436Z: Converting input to TSV format
+2025-03-10T23:11:53.454Z: TSV content size: 9054 bytes
+2025-03-10T23:11:53.456Z: Processing with command: gl2ol, book: 1sa
+2025-03-10T23:12:03.499Z: Processing completed successfully
+2025-03-10T23:12:03.504Z: Converting output to final format
+2025-03-10T23:12:03.518Z: Output content size: 10520 bytes
+2025-03-10T23:12:03.522Z: Writing output to: /data/shared/output.csv
+2025-03-10T23:12:03.527Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-10T23:12:03.547Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-10T23:12:03.560Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-10T23:12:03.566Z: Exiting with success code 0
+2025-03-11T13:48:47.005Z: Starting script
+2025-03-11T13:48:47.035Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-11T13:48:47.037Z: Current working directory: /home/node
+2025-03-11T13:48:47.038Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-11T13:48:47.040Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-11T13:48:47.042Z: Input file size: 9149 bytes
+2025-03-11T13:48:47.043Z: Input format: .csv, Output format: .csv
+2025-03-11T13:48:47.045Z: Converting input to TSV format
+2025-03-11T13:48:47.074Z: TSV content size: 9046 bytes
+2025-03-11T13:48:47.076Z: Processing with command: gl2ol, book: 1sa
+2025-03-11T13:48:55.406Z: Processing completed successfully
+2025-03-11T13:48:55.409Z: Converting output to final format
+2025-03-11T13:48:55.422Z: Output content size: 8975 bytes
+2025-03-11T13:48:55.424Z: Writing output to: /data/shared/output.csv
+2025-03-11T13:48:55.429Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-11T13:48:55.449Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-11T13:48:55.459Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-11T13:48:55.463Z: Exiting with success code 0
+2025-03-11T13:49:29.095Z: Starting script
+2025-03-11T13:49:29.103Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-11T13:49:29.104Z: Current working directory: /home/node
+2025-03-11T13:49:29.106Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-11T13:49:29.108Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-11T13:49:29.111Z: Input file size: 9149 bytes
+2025-03-11T13:49:29.114Z: Input format: .csv, Output format: .csv
+2025-03-11T13:49:29.116Z: Converting input to TSV format
+2025-03-11T13:49:29.138Z: TSV content size: 9046 bytes
+2025-03-11T13:49:29.142Z: Processing with command: gl2ol, book: 1sa
+2025-03-11T13:49:37.072Z: Processing completed successfully
+2025-03-11T13:49:37.074Z: Converting output to final format
+2025-03-11T13:49:37.085Z: Output content size: 8975 bytes
+2025-03-11T13:49:37.087Z: Writing output to: /data/shared/output.csv
+2025-03-11T13:49:37.092Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-11T13:49:37.123Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-11T13:49:37.131Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-11T13:49:37.137Z: Exiting with success code 0
+2025-03-11T13:58:38.355Z: Starting script
+2025-03-11T13:58:38.362Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-11T13:58:38.364Z: Current working directory: /home/node
+2025-03-11T13:58:38.365Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-11T13:58:38.367Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-11T13:58:38.369Z: Input file size: 9149 bytes
+2025-03-11T13:58:38.371Z: Input format: .csv, Output format: .csv
+2025-03-11T13:58:38.372Z: Converting input to TSV format
+2025-03-11T13:58:38.390Z: TSV content size: 9046 bytes
+2025-03-11T13:58:38.392Z: Processing with command: gl2ol, book: 1sa
+2025-03-11T13:58:46.408Z: Processing completed successfully
+2025-03-11T13:58:46.411Z: Converting output to final format
+2025-03-11T13:58:46.424Z: Output content size: 8975 bytes
+2025-03-11T13:58:46.426Z: Writing output to: /data/shared/output.csv
+2025-03-11T13:58:46.430Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-11T13:58:46.451Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-11T13:58:46.460Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-11T13:58:46.466Z: Exiting with success code 0
+2025-03-11T14:04:45.282Z: Starting script
+2025-03-11T14:04:45.294Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-11T14:04:45.295Z: Current working directory: /home/node
+2025-03-11T14:04:45.296Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-11T14:04:45.298Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-11T14:04:45.300Z: Input file size: 9149 bytes
+2025-03-11T14:04:45.301Z: Input format: .csv, Output format: .csv
+2025-03-11T14:04:45.303Z: Converting input to TSV format
+2025-03-11T14:04:45.320Z: TSV content size: 9046 bytes
+2025-03-11T14:04:45.321Z: Processing with command: gl2ol, book: 1sa
+2025-03-11T14:04:53.541Z: Processing completed successfully
+2025-03-11T14:04:53.543Z: Converting output to final format
+2025-03-11T14:04:53.556Z: Output content size: 8975 bytes
+2025-03-11T14:04:53.558Z: Writing output to: /data/shared/output.csv
+2025-03-11T14:04:53.563Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-11T14:04:53.588Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-11T14:04:53.596Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-11T14:04:53.600Z: Exiting with success code 0
+2025-03-11T14:15:29.755Z: Starting script
+2025-03-11T14:15:29.774Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-11T14:15:29.776Z: Current working directory: /home/node
+2025-03-11T14:15:29.777Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-11T14:15:29.779Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-11T14:15:29.781Z: Input file size: 9149 bytes
+2025-03-11T14:15:29.782Z: Input format: .csv, Output format: .csv
+2025-03-11T14:15:29.785Z: Converting input to TSV format
+2025-03-11T14:15:29.806Z: TSV content size: 9046 bytes
+2025-03-11T14:15:29.809Z: Processing with command: gl2ol, book: 1sa
+2025-03-11T14:15:38.370Z: Starting script
+2025-03-11T14:15:38.375Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-11T14:15:38.376Z: Current working directory: /home/node
+2025-03-11T14:15:38.379Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-11T14:15:38.380Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-11T14:15:38.382Z: Input file size: 9149 bytes
+2025-03-11T14:15:38.384Z: Input format: .csv, Output format: .csv
+2025-03-11T14:15:38.385Z: Converting input to TSV format
+2025-03-11T14:15:38.405Z: TSV content size: 9046 bytes
+2025-03-11T14:15:38.406Z: Processing with command: gl2ol, book: 1sa
+2025-03-11T14:15:39.377Z: Processing completed successfully
+2025-03-11T14:15:39.380Z: Converting output to final format
+2025-03-11T14:15:39.394Z: Output content size: 8975 bytes
+2025-03-11T14:15:39.396Z: Writing output to: /data/shared/output.csv
+2025-03-11T14:15:39.400Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-11T14:15:39.426Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-11T14:15:39.436Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-11T14:15:39.441Z: Exiting with success code 0
+2025-03-11T14:15:46.501Z: Processing completed successfully
+2025-03-11T14:15:46.503Z: Converting output to final format
+2025-03-11T14:15:46.520Z: Output content size: 8975 bytes
+2025-03-11T14:15:46.522Z: Writing output to: /data/shared/output.csv
+2025-03-11T14:15:46.527Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-11T14:15:46.561Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-11T14:15:46.571Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-11T14:15:46.577Z: Exiting with success code 0
+2025-03-11T15:14:38.396Z: Starting script
+2025-03-11T15:14:38.402Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-11T15:14:38.403Z: Current working directory: /home/node
+2025-03-11T15:14:38.404Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-11T15:14:38.407Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-11T15:14:38.410Z: Input file size: 9149 bytes
+2025-03-11T15:14:38.412Z: Input format: .csv, Output format: .csv
+2025-03-11T15:14:38.413Z: Converting input to TSV format
+2025-03-11T15:14:38.434Z: TSV content size: 9046 bytes
+2025-03-11T15:14:38.436Z: Processing with command: gl2ol, book: 1sa
+2025-03-11T15:14:46.398Z: Processing completed successfully
+2025-03-11T15:14:46.400Z: Converting output to final format
+2025-03-11T15:14:46.412Z: Output content size: 8975 bytes
+2025-03-11T15:14:46.414Z: Writing output to: /data/shared/output.csv
+2025-03-11T15:14:46.419Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-11T15:14:46.441Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-11T15:14:46.450Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-11T15:14:46.456Z: Exiting with success code 0
+2025-03-11T15:18:39.162Z: Starting script
+2025-03-11T15:18:39.167Z: Command line: /usr/local/bin/node /data/shared/csv-cli.mjs gl2ol -i /data/shared/englishtoconvert.csv -o /data/shared/output.csv -b 1sa
+2025-03-11T15:18:39.169Z: Current working directory: /home/node
+2025-03-11T15:18:39.171Z: Parsed options: {"command":"gl2ol","input":"/data/shared/englishtoconvert.csv","output":"/data/shared/output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":true}
+2025-03-11T15:18:39.173Z: Reading input file: /data/shared/englishtoconvert.csv
+2025-03-11T15:18:39.177Z: Input file size: 9149 bytes
+2025-03-11T15:18:39.179Z: Input format: .csv, Output format: .csv
+2025-03-11T15:18:39.181Z: Converting input to TSV format
+2025-03-11T15:18:39.203Z: TSV content size: 9046 bytes
+2025-03-11T15:18:39.206Z: Processing with command: gl2ol, book: 1sa
+2025-03-11T15:18:47.143Z: Processing completed successfully
+2025-03-11T15:18:47.146Z: Converting output to final format
+2025-03-11T15:18:47.160Z: Output content size: 8975 bytes
+2025-03-11T15:18:47.162Z: Writing output to: /data/shared/output.csv
+2025-03-11T15:18:47.168Z: Writing output to fixed location: /data/shared/output.csv
+2025-03-11T15:18:47.193Z: Writing output to fixed location: /data/shared/output.tsv
+2025-03-11T15:18:47.209Z: Wrote error file: /data/shared/output.csv.errors.json
+2025-03-11T15:18:47.218Z: Exiting with success code 0
+2025-03-12T22:12:58.349Z: Starting script
+2025-03-12T22:12:58.350Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i englishtoconvert.csv -b 1sa -f
+2025-03-12T22:12:58.350Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:12:58.351Z: Parsed options: {"command":"ol2gl","input":"englishtoconvert.csv","output":"output.csv","book":"1sa","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:12:58.351Z: Reading input file: englishtoconvert.csv
+2025-03-12T22:12:58.351Z: Input file size: 9149 bytes
+2025-03-12T22:12:58.352Z: Input format: .csv, Output format: .csv
+2025-03-12T22:12:58.352Z: Converting input to TSV format
+2025-03-12T22:12:58.363Z: TSV content size: 9046 bytes
+2025-03-12T22:12:58.364Z: Processing with command: ol2gl, book: 1sa
+2025-03-12T22:13:05.424Z: Processing completed successfully
+2025-03-12T22:13:05.424Z: Converting output to final format
+2025-03-12T22:13:05.561Z: Output content size: 66101 bytes
+2025-03-12T22:13:05.562Z: Writing output to: output.csv
+2025-03-12T22:13:05.564Z: Wrote error file: output.csv.errors.json
+2025-03-12T22:16:33.585Z: Starting script
+2025-03-12T22:16:33.586Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f
+2025-03-12T22:16:33.587Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:16:46.866Z: Starting script
+2025-03-12T22:16:46.867Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:16:46.867Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:16:46.868Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:16:46.869Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:16:46.869Z: Input file size: 51272 bytes
+2025-03-12T22:16:46.869Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:16:46.870Z: Converting input to TSV format
+2025-03-12T22:16:46.870Z: TSV content size: 51272 bytes
+2025-03-12T22:16:46.871Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:16:48.410Z: Processing completed successfully
+2025-03-12T22:16:48.410Z: Converting output to final format
+2025-03-12T22:16:48.410Z: Output content size: 37536 bytes
+2025-03-12T22:16:48.411Z: Writing output to: output.tsv
+2025-03-12T22:20:15.384Z: Starting script
+2025-03-12T22:20:15.385Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:20:15.385Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:20:15.386Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:20:15.386Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:20:15.387Z: Input file size: 51272 bytes
+2025-03-12T22:20:15.387Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:20:15.387Z: Converting input to TSV format
+2025-03-12T22:20:15.387Z: TSV content size: 51272 bytes
+2025-03-12T22:20:15.388Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:20:17.278Z: Processing completed successfully
+2025-03-12T22:20:17.278Z: Converting output to final format
+2025-03-12T22:20:17.279Z: Output content size: 63858 bytes
+2025-03-12T22:20:17.279Z: Writing output to: output.tsv
+2025-03-12T22:23:30.384Z: Starting script
+2025-03-12T22:23:30.385Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:23:30.385Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:23:30.386Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:23:30.386Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:23:30.387Z: Input file size: 51272 bytes
+2025-03-12T22:23:30.388Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:23:30.388Z: Converting input to TSV format
+2025-03-12T22:23:30.388Z: TSV content size: 51272 bytes
+2025-03-12T22:23:30.388Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:23:31.973Z: Processing completed successfully
+2025-03-12T22:23:31.974Z: Converting output to final format
+2025-03-12T22:23:31.974Z: Output content size: 66638 bytes
+2025-03-12T22:23:31.974Z: Writing output to: output.tsv
+2025-03-12T22:28:05.542Z: Starting script
+2025-03-12T22:28:05.544Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:28:05.545Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:28:05.545Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:28:05.546Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:28:05.547Z: Input file size: 51272 bytes
+2025-03-12T22:28:05.547Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:28:05.547Z: Converting input to TSV format
+2025-03-12T22:28:05.548Z: TSV content size: 51272 bytes
+2025-03-12T22:28:05.548Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:28:07.161Z: Processing completed successfully
+2025-03-12T22:28:07.162Z: Converting output to final format
+2025-03-12T22:28:07.162Z: Output content size: 66638 bytes
+2025-03-12T22:28:07.162Z: Writing output to: output.tsv
+2025-03-12T22:30:00.107Z: Starting script
+2025-03-12T22:30:00.109Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:30:00.109Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:30:00.109Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:30:00.110Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:30:00.110Z: Input file size: 51272 bytes
+2025-03-12T22:30:00.111Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:30:00.111Z: Converting input to TSV format
+2025-03-12T22:30:00.111Z: TSV content size: 51272 bytes
+2025-03-12T22:30:00.111Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:30:01.789Z: Processing completed successfully
+2025-03-12T22:30:01.790Z: Converting output to final format
+2025-03-12T22:30:01.790Z: Output content size: 63250 bytes
+2025-03-12T22:30:01.790Z: Writing output to: output.tsv
+2025-03-12T22:31:32.278Z: Starting script
+2025-03-12T22:31:32.280Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:31:32.280Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:31:32.282Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:31:32.282Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:31:32.283Z: Input file size: 51272 bytes
+2025-03-12T22:31:32.283Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:31:32.284Z: Converting input to TSV format
+2025-03-12T22:31:32.284Z: TSV content size: 51272 bytes
+2025-03-12T22:31:32.284Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:31:33.806Z: Processing completed successfully
+2025-03-12T22:31:33.806Z: Converting output to final format
+2025-03-12T22:31:33.807Z: Output content size: 63250 bytes
+2025-03-12T22:31:33.807Z: Writing output to: output.tsv
+2025-03-12T22:32:07.242Z: Starting script
+2025-03-12T22:32:07.243Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:32:07.244Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:32:07.252Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:32:07.252Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:32:07.253Z: Input file size: 51272 bytes
+2025-03-12T22:32:07.253Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:32:07.254Z: Converting input to TSV format
+2025-03-12T22:32:07.254Z: TSV content size: 51272 bytes
+2025-03-12T22:32:07.254Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:32:08.848Z: Processing completed successfully
+2025-03-12T22:32:08.848Z: Converting output to final format
+2025-03-12T22:32:08.849Z: Output content size: 63250 bytes
+2025-03-12T22:32:08.849Z: Writing output to: output.tsv
+2025-03-12T22:34:59.954Z: Starting script
+2025-03-12T22:34:59.955Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:34:59.956Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:34:59.956Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:34:59.957Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:34:59.957Z: Input file size: 51272 bytes
+2025-03-12T22:34:59.958Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:34:59.958Z: Converting input to TSV format
+2025-03-12T22:34:59.958Z: TSV content size: 51272 bytes
+2025-03-12T22:34:59.958Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:35:01.987Z: Processing completed successfully
+2025-03-12T22:35:01.987Z: Converting output to final format
+2025-03-12T22:35:01.987Z: Output content size: 63250 bytes
+2025-03-12T22:35:01.988Z: Writing output to: output.tsv
+2025-03-12T22:35:19.814Z: Starting script
+2025-03-12T22:35:19.815Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:35:19.815Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:35:19.816Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:35:19.817Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:35:19.818Z: Input file size: 51272 bytes
+2025-03-12T22:35:19.818Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:35:19.818Z: Converting input to TSV format
+2025-03-12T22:35:19.818Z: TSV content size: 51272 bytes
+2025-03-12T22:35:19.819Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:35:21.535Z: Processing completed successfully
+2025-03-12T22:35:21.535Z: Converting output to final format
+2025-03-12T22:35:21.536Z: Output content size: 63250 bytes
+2025-03-12T22:35:21.537Z: Writing output to: output.tsv
+2025-03-12T22:38:08.582Z: Starting script
+2025-03-12T22:38:08.583Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:38:08.583Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:38:08.583Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:38:08.584Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:38:08.584Z: Input file size: 51272 bytes
+2025-03-12T22:38:08.585Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:38:08.585Z: Converting input to TSV format
+2025-03-12T22:38:08.585Z: TSV content size: 51272 bytes
+2025-03-12T22:38:08.585Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:38:10.094Z: Processing completed successfully
+2025-03-12T22:38:10.095Z: Converting output to final format
+2025-03-12T22:38:10.095Z: Output content size: 63250 bytes
+2025-03-12T22:38:10.095Z: Writing output to: output.tsv
+2025-03-12T22:39:45.118Z: Starting script
+2025-03-12T22:39:45.119Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:39:45.119Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:39:45.120Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:39:45.120Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:39:45.121Z: Input file size: 51272 bytes
+2025-03-12T22:39:45.122Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:39:45.122Z: Converting input to TSV format
+2025-03-12T22:39:45.122Z: TSV content size: 51272 bytes
+2025-03-12T22:39:45.123Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:39:46.802Z: Processing completed successfully
+2025-03-12T22:39:46.803Z: Converting output to final format
+2025-03-12T22:39:46.803Z: Output content size: 63250 bytes
+2025-03-12T22:39:46.803Z: Writing output to: output.tsv
+2025-03-12T22:40:24.916Z: Starting script
+2025-03-12T22:40:24.917Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:40:24.917Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:40:24.918Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:40:24.918Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:40:24.919Z: Input file size: 51272 bytes
+2025-03-12T22:40:24.919Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:40:24.920Z: Converting input to TSV format
+2025-03-12T22:40:24.920Z: TSV content size: 51272 bytes
+2025-03-12T22:40:24.920Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:40:27.021Z: Processing completed successfully
+2025-03-12T22:40:27.021Z: Converting output to final format
+2025-03-12T22:40:27.022Z: Output content size: 63282 bytes
+2025-03-12T22:40:27.022Z: Writing output to: output.tsv
+2025-03-12T22:41:36.654Z: Starting script
+2025-03-12T22:41:36.655Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:41:36.655Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:41:36.656Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:41:36.656Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:41:36.657Z: Input file size: 51272 bytes
+2025-03-12T22:41:36.657Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:41:36.657Z: Converting input to TSV format
+2025-03-12T22:41:36.657Z: TSV content size: 51272 bytes
+2025-03-12T22:41:36.657Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:41:38.309Z: Processing completed successfully
+2025-03-12T22:41:38.310Z: Converting output to final format
+2025-03-12T22:41:38.310Z: Output content size: 63217 bytes
+2025-03-12T22:41:38.310Z: Writing output to: output.tsv
+2025-03-12T22:41:56.099Z: Starting script
+2025-03-12T22:41:56.100Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:41:56.101Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:41:56.101Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:41:56.102Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:41:56.103Z: Input file size: 51272 bytes
+2025-03-12T22:41:56.103Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:41:56.103Z: Converting input to TSV format
+2025-03-12T22:41:56.103Z: TSV content size: 51272 bytes
+2025-03-12T22:41:56.104Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:41:57.624Z: Processing completed successfully
+2025-03-12T22:41:57.624Z: Converting output to final format
+2025-03-12T22:41:57.625Z: Output content size: 63249 bytes
+2025-03-12T22:41:57.625Z: Writing output to: output.tsv
+2025-03-12T22:44:10.919Z: Starting script
+2025-03-12T22:44:10.920Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:44:10.920Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:44:10.921Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:44:10.921Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:44:10.922Z: Input file size: 51272 bytes
+2025-03-12T22:44:10.922Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:44:10.922Z: Converting input to TSV format
+2025-03-12T22:44:10.923Z: TSV content size: 51272 bytes
+2025-03-12T22:44:10.923Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:44:12.405Z: Processing completed successfully
+2025-03-12T22:44:12.406Z: Converting output to final format
+2025-03-12T22:44:12.406Z: Output content size: 63250 bytes
+2025-03-12T22:44:12.406Z: Writing output to: output.tsv
+2025-03-12T22:45:45.531Z: Starting script
+2025-03-12T22:45:45.532Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba\
+2025-03-12T22:45:45.532Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:45:45.533Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba\\","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:45:45.533Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:45:45.534Z: Input file size: 51272 bytes
+2025-03-12T22:45:45.534Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:45:45.534Z: Converting input to TSV format
+2025-03-12T22:45:45.534Z: TSV content size: 51272 bytes
+2025-03-12T22:45:45.535Z: Processing with command: ol2gl, book: oba\
+2025-03-12T22:45:45.537Z: Processing error: undefined
+2025-03-12T22:45:45.537Z: Converting output to final format
+2025-03-12T22:45:45.538Z: Output content size: 52 bytes
+2025-03-12T22:45:45.538Z: Writing output to: output.tsv
+2025-03-12T22:45:45.541Z: Wrote error file: output.tsv.errors.json
+2025-03-12T22:45:48.493Z: Starting script
+2025-03-12T22:45:48.494Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-12T22:45:48.494Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-12T22:45:48.495Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-12T22:45:48.495Z: Reading input file: tn_OBA.tsv
+2025-03-12T22:45:48.495Z: Input file size: 51272 bytes
+2025-03-12T22:45:48.496Z: Input format: .tsv, Output format: .tsv
+2025-03-12T22:45:48.496Z: Converting input to TSV format
+2025-03-12T22:45:48.496Z: TSV content size: 51272 bytes
+2025-03-12T22:45:48.497Z: Processing with command: ol2gl, book: oba
+2025-03-12T22:45:50.341Z: Processing completed successfully
+2025-03-12T22:45:50.341Z: Converting output to final format
+2025-03-12T22:45:50.342Z: Output content size: 63249 bytes
+2025-03-12T22:45:50.342Z: Writing output to: output.tsv
+2025-03-13T16:02:51.633Z: Starting script
+2025-03-13T16:02:51.634Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-13T16:02:51.634Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-13T16:02:51.634Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-13T16:02:51.635Z: Reading input file: tn_OBA.tsv
+2025-03-13T16:02:51.636Z: Input file size: 51272 bytes
+2025-03-13T16:02:51.636Z: Input format: .tsv, Output format: .tsv
+2025-03-13T16:02:51.636Z: Converting input to TSV format
+2025-03-13T16:02:51.636Z: TSV content size: 51272 bytes
+2025-03-13T16:02:51.637Z: Processing with command: ol2gl, book: oba
+2025-03-13T16:02:52.926Z: Processing completed successfully
+2025-03-13T16:02:52.926Z: Converting output to final format
+2025-03-13T16:02:52.927Z: Output content size: 63249 bytes
+2025-03-13T16:02:52.927Z: Writing output to: output.tsv
+2025-03-13T16:04:51.533Z: Starting script
+2025-03-13T16:04:51.534Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-13T16:04:51.534Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-13T16:04:51.534Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-13T16:04:51.535Z: Reading input file: tn_OBA.tsv
+2025-03-13T16:04:51.535Z: Input file size: 51272 bytes
+2025-03-13T16:04:51.536Z: Input format: .tsv, Output format: .tsv
+2025-03-13T16:04:51.536Z: Converting input to TSV format
+2025-03-13T16:04:51.537Z: TSV content size: 51272 bytes
+2025-03-13T16:04:51.537Z: Processing with command: ol2gl, book: oba
+2025-03-13T16:04:52.816Z: Processing completed successfully
+2025-03-13T16:04:52.816Z: Converting output to final format
+2025-03-13T16:04:52.817Z: Output content size: 63249 bytes
+2025-03-13T16:04:52.817Z: Writing output to: output.tsv
+2025-03-13T16:23:09.242Z: Starting script
+2025-03-13T16:23:09.243Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-13T16:23:09.244Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-13T16:23:09.244Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-13T16:23:09.244Z: Reading input file: tn_OBA.tsv
+2025-03-13T16:23:09.245Z: Input file size: 51272 bytes
+2025-03-13T16:23:09.245Z: Input format: .tsv, Output format: .tsv
+2025-03-13T16:23:09.245Z: Converting input to TSV format
+2025-03-13T16:23:09.246Z: TSV content size: 51272 bytes
+2025-03-13T16:23:09.246Z: Processing with command: ol2gl, book: oba
+2025-03-13T16:23:10.663Z: Processing completed successfully
+2025-03-13T16:23:10.664Z: Converting output to final format
+2025-03-13T16:23:10.664Z: Output content size: 63249 bytes
+2025-03-13T16:23:10.664Z: Writing output to: output.tsv
+2025-03-13T18:01:09.434Z: Starting script
+2025-03-13T18:01:09.435Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-13T18:01:09.435Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-13T18:01:09.436Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-13T18:01:09.436Z: Reading input file: tn_OBA.tsv
+2025-03-13T18:01:09.436Z: Input file size: 51272 bytes
+2025-03-13T18:01:09.437Z: Input format: .tsv, Output format: .tsv
+2025-03-13T18:01:09.437Z: Converting input to TSV format
+2025-03-13T18:01:09.437Z: TSV content size: 51272 bytes
+2025-03-13T18:01:09.437Z: Processing with command: ol2gl, book: oba
+2025-03-13T18:01:10.885Z: Processing completed successfully
+2025-03-13T18:01:10.885Z: Converting output to final format
+2025-03-13T18:01:10.886Z: Output content size: 102954 bytes
+2025-03-13T18:01:10.886Z: Writing output to: output.tsv
+2025-03-13T20:49:18.517Z: Starting script
+2025-03-13T20:49:18.518Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-13T20:49:18.519Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-13T20:49:18.519Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-13T20:49:18.519Z: Reading input file: tn_OBA.tsv
+2025-03-13T20:49:18.520Z: Input file size: 51272 bytes
+2025-03-13T20:49:18.520Z: Input format: .tsv, Output format: .tsv
+2025-03-13T20:49:18.521Z: Converting input to TSV format
+2025-03-13T20:49:18.521Z: TSV content size: 51272 bytes
+2025-03-13T20:49:18.521Z: Processing with command: ol2gl, book: oba
+2025-03-13T20:49:55.228Z: Processing completed successfully
+2025-03-13T20:49:55.228Z: Converting output to final format
+2025-03-13T20:49:55.229Z: Output content size: 102954 bytes
+2025-03-13T20:49:55.229Z: Writing output to: output.tsv
+2025-03-13T20:54:35.804Z: Starting script
+2025-03-13T20:54:35.805Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-13T20:54:35.805Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-13T20:54:35.806Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-13T20:54:35.806Z: Reading input file: tn_OBA.tsv
+2025-03-13T20:54:35.807Z: Input file size: 51272 bytes
+2025-03-13T20:54:35.807Z: Input format: .tsv, Output format: .tsv
+2025-03-13T20:54:35.808Z: Converting input to TSV format
+2025-03-13T20:54:35.808Z: TSV content size: 51272 bytes
+2025-03-13T20:54:35.808Z: Processing with command: ol2gl, book: oba
+2025-03-13T20:54:37.607Z: Processing completed successfully
+2025-03-13T20:54:37.608Z: Converting output to final format
+2025-03-13T20:54:37.608Z: Output content size: 102954 bytes
+2025-03-13T20:54:37.609Z: Writing output to: output.tsv
+2025-03-13T20:56:06.327Z: Starting script
+2025-03-13T20:56:06.328Z: Command line: C:\Program Files\nodejs\node.exe C:\Users\benja\Documents\GitHub\tsv-quote-converters\csv-cli.mjs ol2gl -i tn_OBA.tsv -f -b oba
+2025-03-13T20:56:06.329Z: Current working directory: C:\Users\benja\Documents\GitHub\tsv-quote-converters
+2025-03-13T20:56:06.329Z: Parsed options: {"command":"ol2gl","input":"tn_OBA.tsv","output":"output.tsv","book":"oba","bible":"unfoldingWord/en_ult","trySeparators":false,"quiet":false,"silent":false,"forceSuccess":false,"includeFullVerse":true,"n8nMode":false}
+2025-03-13T20:56:06.330Z: Reading input file: tn_OBA.tsv
+2025-03-13T20:56:06.330Z: Input file size: 51272 bytes
+2025-03-13T20:56:06.331Z: Input format: .tsv, Output format: .tsv
+2025-03-13T20:56:06.331Z: Converting input to TSV format
+2025-03-13T20:56:06.332Z: TSV content size: 51272 bytes
+2025-03-13T20:56:06.332Z: Processing with command: ol2gl, book: oba
+2025-03-13T20:56:07.896Z: Processing completed successfully
+2025-03-13T20:56:07.897Z: Converting output to final format
+2025-03-13T20:56:07.897Z: Output content size: 102954 bytes
+2025-03-13T20:56:07.898Z: Writing output to: output.tsv
